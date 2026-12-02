@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: GuildKeeper Welcomer
+## Group: GuildKeeper
+## Notes: Welcoming for GuildKeeper: a whisper to each person who joins the guild, one short guild-chat line for a few who join together, the guild's rules and Discord after, and the Welcomes page to word it all. With GuildKeeper Recruiter it greets the people you recruited; without it, everyone who joins. Needs GuildKeeper.
+## Author: Blades of Law
+## Version: @project-version@
+## X-Curse-Project-ID: REPLACE_WITH_CURSEFORGE_PROJECT_ID
+## Dependencies: GuildKeeper
+## X-GuildKeeper-Core: 1
+## IconTexture: Interface\Icons\INV_Misc_Horn_01
+
+# A GuildKeeper plugin: GuildKeeper (## Dependencies) holds the code; this folder only switches it on.
+# The welcome settings stay in GuildKeeperDB (SavedVariables/GuildKeeper.lua), where they always were.
+Welcomer.lua
